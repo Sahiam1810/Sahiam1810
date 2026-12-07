@@ -1,7 +1,6 @@
 # ¡Hola! 👋 Soy Sahiam Valentina Esteban 
 
-<img src="assets/images/PortadaActulizada.png" alt="Portada Sahiam" width="550">
-
+<img src="assets\images\PortadaActualizada.png.png" alt="Portada Sahiam" width="550">
 
 ### Tecnologías y Herramientas
 
